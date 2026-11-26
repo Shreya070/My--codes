@@ -1,0 +1,16 @@
+  {
+        "recipeId": 2,
+        "recipeName": "tea",
+        "instructions": "boil",
+        "date": "2023-03-01",
+        "summary": "Boil it",
+        "status": true,
+        "ingredient": [
+            {
+                "ingredientId": 2,
+                "ingredientName": "maggie",
+                "quantity": 5,
+                "measurement": "50 gm"
+            }
+        ]
+    }
